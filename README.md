@@ -19,29 +19,30 @@
 | 📦 产品 / 应用 | 桌面 / 移动应用、自托管工具、效率产品、开源替代品 |
 
 <!-- WEEKLY:START -->
-## 📅 最新一期：2026-W44
+## 📅 最新一期：2026-W45
 
-> 生成于 2026-10-26 · 数据源 GitHub Trending (weekly) · 候选 139 个，相关 119 个，过滤 20 个 · 过滤方式：关键词规则
+> 生成于 2026-11-02 · 数据源 GitHub Trending (weekly) · 候选 146 个，相关 119 个，过滤 27 个 · 过滤方式：关键词规则
 
 ### 🔥 本周 Top 10
 
 | # | 项目 | 简介 | 本周 ⭐ | 总 ⭐ |
 |---|---|---|---|---|
-| 1 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings | +15.1k | 47.3k |
-| 2 | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages. | +11.8k | 87.3k |
-| 3 | [stablyai/orca](https://github.com/stablyai/orca) | Orca is the place for working with a fleet of agents (e.g. Grok Bot, Claude Code). Run any coding agent with your own subscription. Available on desktop, mobile and remote runtime. | +9.6k | 106.1k |
-| 4 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. | +9.5k | 176.3k |
-| 5 | [xerj-org/xerj](https://github.com/xerj-org/xerj) | Local-first search engine and MCP server for AI agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora. | +7.6k | 15.6k |
-| 6 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store. | +6.9k | 135.5k |
-| 7 | [anomalyco/opencode](https://github.com/anomalyco/opencode) | The open source coding agent. | +5.9k | 221.6k |
-| 8 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Write HTML. Render video. Built for agents. | +5.6k | 72.4k |
-| 9 | [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world. | +4.8k | 143.0k |
-| 10 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | The design language that makes your AI harness better at design. | +4.7k | 88.0k |
+| 1 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. | +12.0k | 99.7k |
+| 2 | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | Anti-AI-slop design skill for Claude Code, Cursor, and Codex. | +11.6k | 45.2k |
+| 3 | [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/. | +11.0k | 53.9k |
+| 4 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings | +10.1k | 56.7k |
+| 5 | [YuJunZhiXue/dsh-purge](https://github.com/YuJunZhiXue/dsh-purge) | DeepSeek Harness 破甲：让所有模型都能破甲，不同模型可换不同提示词；默认提示词面向国模「小码酱」。Jailbreak for every model — swap prompts per model. 求 Star 收藏 ⭐ 如要二开，请查看署名要求部分 | +6.6k | 15.7k |
+| 6 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. | +6.3k | 295.0k |
+| 7 | [obra/superpowers](https://github.com/obra/superpowers) | An agentic skills framework & software development methodology that works. | +5.9k | 310.8k |
+| 8 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More | +5.9k | 109.9k |
+| 9 | [JetBrains/thinkrail](https://github.com/JetBrains/thinkrail) | Vibe code with pi in a lightweight, real IDE that customises itself around the way you work — The Vibe You Need | +5.8k | 7.1k |
+| 10 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store. | +5.7k | 140.7k |
 
-👉 [查看 2026-W44 完整周报（全部分类 + 已过滤项目）](reports/2026/2026-W44.md)
+👉 [查看 2026-W45 完整周报（全部分类 + 已过滤项目）](reports/2026/2026-W45.md)
 
 ## 🗂️ 历史周报
 
+- [2026-W45](reports/2026/2026-W45.md)
 - [2026-W44](reports/2026/2026-W44.md)
 - [2026-W43](reports/2026/2026-W43.md)
 <!-- WEEKLY:END -->
