@@ -19,29 +19,30 @@
 | 📦 产品 / 应用 | 桌面 / 移动应用、自托管工具、效率产品、开源替代品 |
 
 <!-- WEEKLY:START -->
-## 📅 最新一期：2026-W45
+## 📅 最新一期：2026-W47
 
-> 生成于 2026-11-02 · 数据源 GitHub Trending (weekly) · 候选 146 个，相关 119 个，过滤 27 个 · 过滤方式：关键词规则
+> 生成于 2026-11-16 · 数据源 GitHub Trending (weekly) · 候选 144 个，相关 122 个，过滤 22 个 · 过滤方式：关键词规则
 
 ### 🔥 本周 Top 10
 
 | # | 项目 | 简介 | 本周 ⭐ | 总 ⭐ |
 |---|---|---|---|---|
-| 1 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. | +12.0k | 99.7k |
-| 2 | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | Anti-AI-slop design skill for Claude Code, Cursor, and Codex. | +11.6k | 45.2k |
-| 3 | [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/. | +11.0k | 53.9k |
-| 4 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings | +10.1k | 56.7k |
-| 5 | [YuJunZhiXue/dsh-purge](https://github.com/YuJunZhiXue/dsh-purge) | DeepSeek Harness 破甲：让所有模型都能破甲，不同模型可换不同提示词；默认提示词面向国模「小码酱」。Jailbreak for every model — swap prompts per model. 求 Star 收藏 ⭐ 如要二开，请查看署名要求部分 | +6.6k | 15.7k |
-| 6 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. | +6.3k | 295.0k |
-| 7 | [obra/superpowers](https://github.com/obra/superpowers) | An agentic skills framework & software development methodology that works. | +5.9k | 310.8k |
-| 8 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More | +5.9k | 109.9k |
-| 9 | [JetBrains/thinkrail](https://github.com/JetBrains/thinkrail) | Vibe code with pi in a lightweight, real IDE that customises itself around the way you work — The Vibe You Need | +5.8k | 7.1k |
-| 10 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store. | +5.7k | 140.7k |
+| 1 | [meta/astryx](https://github.com/meta/astryx) | An open source design system that's fully customizable and agent ready | +13.5k | 29.1k |
+| 2 | [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) | Hunt down social media accounts by username across social networks | +10.4k | 112.7k |
+| 3 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | The best way to control Claude Code, Codex and more from any computer or phone | +9.3k | 61.9k |
+| 4 | [anthropics/skills](https://github.com/anthropics/skills) | Public repository for Agent Skills | +6.1k | 195.5k |
+| 5 | [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) | Keep your coding agent up to date with the latest web best practices | +5.7k | 7.5k |
+| 6 | [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) | Open-source Grok Bot alternative with a virtual machine that bots can use | +5.5k | 23.7k |
+| 7 | [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | Open-source plugin for designing and reviewing software with agents | +5.1k | 20.0k |
+| 8 | [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) | Computer use CLI for AI agents | +4.7k | 24.4k |
+| 9 | [we-promise/sure](https://github.com/we-promise/sure) | The personal finance app for everyone (by everyone) | +4.6k | 15.8k |
+| 10 | [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs. | +4.5k | 72.6k |
 
-👉 [查看 2026-W45 完整周报（全部分类 + 已过滤项目）](reports/2026/2026-W45.md)
+👉 [查看 2026-W47 完整周报（全部分类 + 已过滤项目）](reports/2026/2026-W47.md)
 
 ## 🗂️ 历史周报
 
+- [2026-W47](reports/2026/2026-W47.md)
 - [2026-W45](reports/2026/2026-W45.md)
 - [2026-W44](reports/2026/2026-W44.md)
 - [2026-W43](reports/2026/2026-W43.md)
