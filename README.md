@@ -19,29 +19,30 @@
 | 📦 产品 / 应用 | 桌面 / 移动应用、自托管工具、效率产品、开源替代品 |
 
 <!-- WEEKLY:START -->
-## 📅 最新一期：2026-W47
+## 📅 最新一期：2026-W48
 
-> 生成于 2026-11-16 · 数据源 GitHub Trending (weekly) · 候选 144 个，相关 122 个，过滤 22 个 · 过滤方式：关键词规则
+> 生成于 2026-11-23 · 数据源 GitHub Trending (weekly) · 候选 142 个，相关 116 个，过滤 26 个 · 过滤方式：关键词规则
 
 ### 🔥 本周 Top 10
 
 | # | 项目 | 简介 | 本周 ⭐ | 总 ⭐ |
 |---|---|---|---|---|
-| 1 | [meta/astryx](https://github.com/meta/astryx) | An open source design system that's fully customizable and agent ready | +13.5k | 29.1k |
-| 2 | [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) | Hunt down social media accounts by username across social networks | +10.4k | 112.7k |
-| 3 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | The best way to control Claude Code, Codex and more from any computer or phone | +9.3k | 61.9k |
-| 4 | [anthropics/skills](https://github.com/anthropics/skills) | Public repository for Agent Skills | +6.1k | 195.5k |
-| 5 | [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) | Keep your coding agent up to date with the latest web best practices | +5.7k | 7.5k |
-| 6 | [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) | Open-source Grok Bot alternative with a virtual machine that bots can use | +5.5k | 23.7k |
-| 7 | [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | Open-source plugin for designing and reviewing software with agents | +5.1k | 20.0k |
-| 8 | [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) | Computer use CLI for AI agents | +4.7k | 24.4k |
-| 9 | [we-promise/sure](https://github.com/we-promise/sure) | The personal finance app for everyone (by everyone) | +4.6k | 15.8k |
-| 10 | [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs. | +4.5k | 72.6k |
+| 1 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | A Claude Code skill bundle for bug hunting and external red-team work - 82 skills, 15 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices. | +11.3k | 18.5k |
+| 2 | [dream-num/univer](https://github.com/dream-num/univer) | Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core. | +6.4k | 31.4k |
+| 3 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. | +5.4k | 309.2k |
+| 4 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary | +4.7k | 73.0k |
+| 5 | [Tencent/LoopForge](https://github.com/Tencent/LoopForge) | Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants. | +4.3k | 5.8k |
+| 6 | [anthropics/skills](https://github.com/anthropics/skills) | Public repository for Agent Skills | +3.9k | 199.2k |
+| 7 | [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys. | +3.7k | 9.9k |
+| 8 | [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) | Open-source Grok Bot alternative with a virtual machine that bots can use | +3.7k | 27.0k |
+| 9 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible. | +3.7k | 55.5k |
+| 10 | [meta/astryx](https://github.com/meta/astryx) | An open source design system that's fully customizable and agent ready | +3.6k | 32.4k |
 
-👉 [查看 2026-W47 完整周报（全部分类 + 已过滤项目）](reports/2026/2026-W47.md)
+👉 [查看 2026-W48 完整周报（全部分类 + 已过滤项目）](reports/2026/2026-W48.md)
 
 ## 🗂️ 历史周报
 
+- [2026-W48](reports/2026/2026-W48.md)
 - [2026-W47](reports/2026/2026-W47.md)
 - [2026-W45](reports/2026/2026-W45.md)
 - [2026-W44](reports/2026/2026-W44.md)
