@@ -19,29 +19,30 @@
 | 📦 产品 / 应用 | 桌面 / 移动应用、自托管工具、效率产品、开源替代品 |
 
 <!-- WEEKLY:START -->
-## 📅 最新一期：2026-W48
+## 📅 最新一期：2026-W49
 
-> 生成于 2026-11-23 · 数据源 GitHub Trending (weekly) · 候选 142 个，相关 116 个，过滤 26 个 · 过滤方式：关键词规则
+> 生成于 2026-11-30 · 数据源 GitHub Trending (weekly) · 候选 148 个，相关 122 个，过滤 26 个 · 过滤方式：关键词规则
 
 ### 🔥 本周 Top 10
 
 | # | 项目 | 简介 | 本周 ⭐ | 总 ⭐ |
 |---|---|---|---|---|
-| 1 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | A Claude Code skill bundle for bug hunting and external red-team work - 82 skills, 15 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices. | +11.3k | 18.5k |
-| 2 | [dream-num/univer](https://github.com/dream-num/univer) | Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core. | +6.4k | 31.4k |
-| 3 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. | +5.4k | 309.2k |
-| 4 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary | +4.7k | 73.0k |
-| 5 | [Tencent/LoopForge](https://github.com/Tencent/LoopForge) | Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants. | +4.3k | 5.8k |
-| 6 | [anthropics/skills](https://github.com/anthropics/skills) | Public repository for Agent Skills | +3.9k | 199.2k |
-| 7 | [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys. | +3.7k | 9.9k |
-| 8 | [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) | Open-source Grok Bot alternative with a virtual machine that bots can use | +3.7k | 27.0k |
-| 9 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible. | +3.7k | 55.5k |
-| 10 | [meta/astryx](https://github.com/meta/astryx) | An open source design system that's fully customizable and agent ready | +3.6k | 32.4k |
+| 1 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices. | +11.1k | 29.2k |
+| 2 | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。 | +5.3k | 19.0k |
+| 3 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary | +4.9k | 77.8k |
+| 4 | [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. | +4.5k | 73.3k |
+| 5 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. | +4.3k | 313.2k |
+| 6 | [anthropics/skills](https://github.com/anthropics/skills) | Public repository for Agent Skills | +3.5k | 202.5k |
+| 7 | [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys. | +3.0k | 12.8k |
+| 8 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor. | +2.4k | 14.6k |
+| 9 | [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) | Open-source Grok Bot alternative with a virtual machine that bots can use | +2.4k | 29.2k |
+| 10 | [n8n-io/nod](https://github.com/n8n-io/nod) | Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n. | +2.1k | 5.4k |
 
-👉 [查看 2026-W48 完整周报（全部分类 + 已过滤项目）](reports/2026/2026-W48.md)
+👉 [查看 2026-W49 完整周报（全部分类 + 已过滤项目）](reports/2026/2026-W49.md)
 
 ## 🗂️ 历史周报
 
+- [2026-W49](reports/2026/2026-W49.md)
 - [2026-W48](reports/2026/2026-W48.md)
 - [2026-W47](reports/2026/2026-W47.md)
 - [2026-W45](reports/2026/2026-W45.md)
