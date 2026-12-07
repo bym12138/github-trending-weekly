@@ -19,29 +19,30 @@
 | 📦 产品 / 应用 | 桌面 / 移动应用、自托管工具、效率产品、开源替代品 |
 
 <!-- WEEKLY:START -->
-## 📅 最新一期：2026-W49
+## 📅 最新一期：2026-W50
 
-> 生成于 2026-11-30 · 数据源 GitHub Trending (weekly) · 候选 148 个，相关 122 个，过滤 26 个 · 过滤方式：关键词规则
+> 生成于 2026-12-07 · 数据源 GitHub Trending (weekly) · 候选 134 个，相关 119 个，过滤 15 个 · 过滤方式：关键词规则
 
 ### 🔥 本周 Top 10
 
 | # | 项目 | 简介 | 本周 ⭐ | 总 ⭐ |
 |---|---|---|---|---|
-| 1 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices. | +11.1k | 29.2k |
-| 2 | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。 | +5.3k | 19.0k |
-| 3 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary | +4.9k | 77.8k |
-| 4 | [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. | +4.5k | 73.3k |
-| 5 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. | +4.3k | 313.2k |
-| 6 | [anthropics/skills](https://github.com/anthropics/skills) | Public repository for Agent Skills | +3.5k | 202.5k |
-| 7 | [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys. | +3.0k | 12.8k |
-| 8 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor. | +2.4k | 14.6k |
-| 9 | [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) | Open-source Grok Bot alternative with a virtual machine that bots can use | +2.4k | 29.2k |
-| 10 | [n8n-io/nod](https://github.com/n8n-io/nod) | Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n. | +2.1k | 5.4k |
+| 1 | [stablyai/orca](https://github.com/stablyai/orca) | Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. | +15.2k | 161.8k |
+| 2 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices. | +8.0k | 36.1k |
+| 3 | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI. | +5.9k | 136.3k |
+| 4 | [obra/superpowers](https://github.com/obra/superpowers) | An agentic skills framework & software development methodology that works. | +5.6k | 334.1k |
+| 5 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. | +5.0k | 217.8k |
+| 6 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. | +4.7k | 206.2k |
+| 7 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop. | +4.7k | 80.1k |
+| 8 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one | +4.5k | 7.8k |
+| 9 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware. | +4.4k | 55.2k |
+| 10 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources. | +4.2k | 81.6k |
 
-👉 [查看 2026-W49 完整周报（全部分类 + 已过滤项目）](reports/2026/2026-W49.md)
+👉 [查看 2026-W50 完整周报（全部分类 + 已过滤项目）](reports/2026/2026-W50.md)
 
 ## 🗂️ 历史周报
 
+- [2026-W50](reports/2026/2026-W50.md)
 - [2026-W49](reports/2026/2026-W49.md)
 - [2026-W48](reports/2026/2026-W48.md)
 - [2026-W47](reports/2026/2026-W47.md)
